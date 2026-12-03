@@ -28,8 +28,9 @@ Step 7: Save and run the application.
 ```
 /*
 Program to print the text “calculator operation”.
-Developed by: S R AMIRITHA
-Registeration Number : 212224220009
+Developed by: A KARTHIK
+Registeration Number : 212225220049
+
 */
 ```
 
